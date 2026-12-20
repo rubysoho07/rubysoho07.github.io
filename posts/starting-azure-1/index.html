@@ -71,51 +71,51 @@
 <p>AWS 계정을 하나 만들었다고 가정하겠습니다. 콘솔에 로그인 해서 각 리전의 VPC 서비스에 들어가면, 기본 VPC, 퍼블릭 서브넷, Internet Gateway, 라우트 테이블, Network ACL, 기본 보안 그룹이 있을 것입니다. Azure 포털에 로그인하면, 아무것도 없습니다. 기본적으로 <strong>구독</strong> 이 필요하고, 구독 아래에 <strong>리소스 그룹</strong>을 생성해야 합니다. 그 아래에 <strong>가상 네트워크</strong>를 구축하고, <strong>서브넷</strong>을 구축합니다. 라우팅 테이블(Azure에서는 <strong>경로 테이블</strong> 이라고 번역했네요)이나 보안 그룹에 대해서는 조금 있다가 설명하겠습니다.</p>
 <p>AWS와 Azure의 각 기능을 비교해 보면 다음과 같습니다.</p>
 <table>
-  <thead>
-      <tr>
-          <th>기능</th>
-          <th>AWS 서비스</th>
-          <th>Azure 서비스</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>가상 네트워크</td>
-          <td>VPC</td>
-          <td>가상 네트워크</td>
-      </tr>
-      <tr>
-          <td>서브넷</td>
-          <td>서브넷</td>
-          <td>서브넷</td>
-      </tr>
-      <tr>
-          <td>인터넷 연결</td>
-          <td>인터넷 게이트웨이</td>
-          <td><em>(따로 설정하는 부분이 없음)</em></td>
-      </tr>
-      <tr>
-          <td>라우팅 테이블</td>
-          <td>라우팅 테이블</td>
-          <td>경로 테이블</td>
-      </tr>
-      <tr>
-          <td>네트워크 ACL</td>
-          <td>네트워크 ACL</td>
-          <td>네트워크 보안 그룹</td>
-      </tr>
-      <tr>
-          <td>보안 그룹</td>
-          <td>보안 그룹</td>
-          <td>네트워크 보안 그룹</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>기능</th>
+					<th>AWS 서비스</th>
+					<th>Azure 서비스</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>가상 네트워크</td>
+					<td>VPC</td>
+					<td>가상 네트워크</td>
+			</tr>
+			<tr>
+					<td>서브넷</td>
+					<td>서브넷</td>
+					<td>서브넷</td>
+			</tr>
+			<tr>
+					<td>인터넷 연결</td>
+					<td>인터넷 게이트웨이</td>
+					<td><em>(따로 설정하는 부분이 없음)</em></td>
+			</tr>
+			<tr>
+					<td>라우팅 테이블</td>
+					<td>라우팅 테이블</td>
+					<td>경로 테이블</td>
+			</tr>
+			<tr>
+					<td>네트워크 ACL</td>
+					<td>네트워크 ACL</td>
+					<td>네트워크 보안 그룹</td>
+			</tr>
+			<tr>
+					<td>보안 그룹</td>
+					<td>보안 그룹</td>
+					<td>네트워크 보안 그룹</td>
+			</tr>
+	</tbody>
 </table>
 <p>구축할 내용을 하나의 그림으로 보여드리면 다음과 같습니다. (라우팅 테이블과 보안 그룹 관련 내용은 생략했습니다)</p>
 <figure><img src="/img/starting-azure-1-1.svg"
-    alt="AWS와 Azure 네트워크 비교 (왼쪽: AWS / 오른쪽: Azure)"><figcaption>
-      <p>AWS와 Azure 네트워크 비교 (왼쪽: AWS / 오른쪽: Azure)</p>
-    </figcaption>
+			alt="AWS와 Azure 네트워크 비교 (왼쪽: AWS / 오른쪽: Azure)"><figcaption>
+			<p>AWS와 Azure 네트워크 비교 (왼쪽: AWS / 오른쪽: Azure)</p>
+		</figcaption>
 </figure>
 
 <p>이후 설명은 Azure에 구독과 리소스 그룹이 설정되어 있음을 가정하겠습니다.</p>
@@ -184,9 +184,9 @@
 <h2 id="네트워크-보안-그룹과-애플리케이션-보안-그룹">네트워크 보안 그룹과 애플리케이션 보안 그룹</h2>
 <p>Azure의 <a href="https://learn.microsoft.com/ko-kr/azure/virtual-network/network-security-groups-overview">네트워크 보안 그룹</a>은 AWS의 Network ACL과 비슷해 보입니다. 우선 순위, 포트, 프로토콜, 소스와 대상, 허용/차단 여부를 설정할 수 있는 것이 AWS의 Network ACL과 비슷하다는 생각이 들었습니다. 네트워크 보안 그룹에서는 우선순위가 높은 규칙을 기준으로 트래픽의 허용/차단 여부를 결정합니다. (아래 스크린샷을 보시면 어떤 느낌인지 이해하실 수 있을거예요. 아래 스크린샷은 개인 계정에서 캡처했습니다)</p>
 <figure><img src="/img/starting-azure-1-2.png"
-    alt="Azure 포털에서 네트워크 보안 그룹 설정"><figcaption>
-      <p>Azure 포털에서 네트워크 보안 그룹 설정</p>
-    </figcaption>
+			alt="Azure 포털에서 네트워크 보안 그룹 설정"><figcaption>
+			<p>Azure 포털에서 네트워크 보안 그룹 설정</p>
+		</figcaption>
 </figure>
 
 <p>네트워크 보안 그룹은 Network ACL과 마찬가지로 서브넷 단위로 연결할 수 있습니다. 하지만, Azure의 네트워크 보안 그룹은 Network ACL과 다르게 네트워크 인터페이스에도 연결할 수 있습니다. AWS의 ENI에 Network ACL을 연결할 수 있다고 생각하시면 되겠습니다. 허용 규칙만 정할 수 있는 AWS의 보안 그룹과 비교하면, 트래픽 허용 및 차단 규칙도 정할 수 있다는 점이 달랐습니다. 가상 서버를 만들 때 사용자가 설정한 네트워크 보안 그룹을 지정할 수 있습니다.</p>
@@ -253,8 +253,9 @@
         (d.head || d.body).appendChild(s);
     })();
 </script>
-<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
-<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+		<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+	
 </section>
 
 			</div>

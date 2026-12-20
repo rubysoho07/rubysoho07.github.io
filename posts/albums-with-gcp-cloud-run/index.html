@@ -77,9 +77,9 @@
 </ul>
 <h2 id="시스템-구성">시스템 구성</h2>
 <figure><img src="/img/albums-with-cloud-run-2.svg"
-    alt="시스템 구성도"><figcaption>
-      <p>시스템 구성도</p>
-    </figcaption>
+			alt="시스템 구성도"><figcaption>
+			<p>시스템 구성도</p>
+		</figcaption>
 </figure>
 
 <h3 id="인프라">인프라</h3>
@@ -107,30 +107,30 @@
 <p>슬랙의 Slash command는 3초 이내 응답해야 합니다. (참고자료: <a href="https://docs.slack.dev/interactivity/implementing-slash-commands/#responding_basic_receipt">Slack 문서</a>) Cloud Run에서 동작하는 컨테이너 인스턴스가 없다면, 콜드 스타트 때문에 처음 요청은 실패한다고 생각해야 합니다. 비용이 안 나가는 것이 우선이라는 점, 그리고 저 혼자만 쓰고 있다는 점 때문에, 이 문제는 그냥 그런가 보다&hellip; 라고 생각하고 받아들이고 있습니다.</p>
 <p>한편, 슬랙 내 워크플로 기능을 써 보면 어떨까? 라는 생각을 했는데요. 해당 기능은 유료 버전에만 제공하고 있습니다. (<a href="https://slack.com/intl/ko-kr/help/articles/17542172840595-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C-%EA%B5%AC%EC%B6%95--Slack%EC%97%90%EC%84%9C-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0">참고</a>) 테스트용으로 저 혼자 쓰는 슬랙 워크스페이스가 있는데 굳이 이걸 위해 돈을 지불하기는 어렵다고 판단했습니다. 새로 구매하는 앨범에 대해서는 링크를 제공하는 정도로만 기능을 구현했습니다.</p>
 <figure><img src="/img/albums-with-cloud-run-add-album.gif"
-    alt="앨범 추가 1단계: 앨범 추가를 위한 사이트 링크를 가져온다"><figcaption>
-      <p>앨범 추가 1단계: 앨범 추가를 위한 사이트 링크를 가져온다</p>
-    </figcaption>
+			alt="앨범 추가 1단계: 앨범 추가를 위한 사이트 링크를 가져온다"><figcaption>
+			<p>앨범 추가 1단계: 앨범 추가를 위한 사이트 링크를 가져온다</p>
+		</figcaption>
 </figure>
 
 <figure><img src="/img/albums-with-cloud-run-add-album-2.gif"
-    alt="앨범 추가 2단계: 웹 브라우저에서 정보를 입력한다"><figcaption>
-      <p>앨범 추가 2단계: 웹 브라우저에서 정보를 입력한다</p>
-    </figcaption>
+			alt="앨범 추가 2단계: 웹 브라우저에서 정보를 입력한다"><figcaption>
+			<p>앨범 추가 2단계: 웹 브라우저에서 정보를 입력한다</p>
+		</figcaption>
 </figure>
 
 <h2 id="마무리">마무리</h2>
 <p>배포 후 1달 넘게 이 애플리케이션을 사용하고 있는데요. 아래와 같이 비용이 전혀 나가지 않은 것을 볼 수 있었습니다. 목표로 했던 것을 제대로 달성한 느낌입니다.</p>
 <figure><img src="/img/albums-with-cloud-run-3.png"
-    alt="비용 관련 통계"><figcaption>
-      <p>비용 관련 통계</p>
-    </figcaption>
+			alt="비용 관련 통계"><figcaption>
+			<p>비용 관련 통계</p>
+		</figcaption>
 </figure>
 
 <p>그리고 최근에 알라딘 중고서점에 가서 <a href="https://open.spotify.com/album/2qivROlvQ8BcUKTaCA7dL2">구매한 앨범</a>이 있는데요. 텐션을 올리기에 좋은 노래가 많아서 한 번 찾아보니, 실물 앨범을 구매한 적이 없었네요. 알라딘에서 찾아 보니, 마침 노원역 근처에 중고 음반이 있어서 저렴하게 들여올 수 있었습니다. 아래와 같이 간단하게 검색이 가능합니다. 아티스트 이름과 앨범 제목을 포함해서 검색해 줍니다.</p>
 <figure><img src="/img/albums-with-cloud-run-search.gif"
-    alt="앨범 검색 과정"><figcaption>
-      <p>앨범 검색 과정</p>
-    </figcaption>
+			alt="앨범 검색 과정"><figcaption>
+			<p>앨범 검색 과정</p>
+		</figcaption>
 </figure>
 
 <p>최근 몇 달 간 구직 중이어서 시간이 많았습니다. 거창한 건 못 해도 개인적으로 필요한 건 만들어 볼 수 있을 거라 생각해서 이런 작업을 해 봤는데요. 이 과정에서 AI 툴들이 이런 소소한 작업들을 저 대신 해줄 수 있고, 여러 도구를 실무에서는 어떤 방식으로 사용하면 좋을지 고민해 볼 수 있는 시간이었습니다. 한편으로 무언가를 만들어 보고 싶은 사람이 있다면, 적은 비용으로 여러 시도를 해 볼 수 있는 방법이 많겠다는 생각을 했습니다.</p>
@@ -182,8 +182,9 @@
         (d.head || d.body).appendChild(s);
     })();
 </script>
-<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
-<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+		<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+	
 </section>
 
 			</div>

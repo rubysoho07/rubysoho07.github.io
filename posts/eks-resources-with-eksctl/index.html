@@ -67,9 +67,9 @@
 <h1 id="kubernetes-클러스터의-구조와-eks">Kubernetes 클러스터의 구조와 EKS</h1>
 <p>Kubernetes 클러스터는 다음과 같이 구성되어 있습니다.</p>
 <figure><img src="https://d33wubrfki0l68.cloudfront.net/2475489eaf20163ec0f54ddc1d92aa8d4c87c96b/e7c81/images/docs/components-of-kubernetes.svg"
-    alt="출처: kubernetes.io"><figcaption>
-      <p>출처: <a href="https://kubernetes.io/ko/docs/concepts/overview/components/">kubernetes.io</a></p>
-    </figcaption>
+			alt="출처: kubernetes.io"><figcaption>
+			<p>출처: <a href="https://kubernetes.io/ko/docs/concepts/overview/components/">kubernetes.io</a></p>
+		</figcaption>
 </figure>
 
 <ul>
@@ -154,9 +154,9 @@
 <p>eksctl은 EKS 클러스터를 만들 때, <code>eksctl-&lt;your-cluster-name&gt;-cluster</code> 라는 이름의 CloudFormation 스택을 생성합니다. 이 스택은 다음과 같은 리소스로 구성되어 있습니다. (가린 부분은 클러스터 이름입니다)</p>
 <p>아래 설명은 Logical ID 기준입니다.</p>
 <figure><img src="/img/eks-resources-with-eksctl-1.png"
-    alt="EKS 클러스터 CloudFormation 스택"><figcaption>
-      <p>EKS 클러스터 CloudFormation 스택</p>
-    </figcaption>
+			alt="EKS 클러스터 CloudFormation 스택"><figcaption>
+			<p>EKS 클러스터 CloudFormation 스택</p>
+		</figcaption>
 </figure>
 
 <ul>
@@ -186,9 +186,9 @@
 <p>EKS 클러스터 CloudFormation 스택을 생성한 후에는 관리형 노드 그룹을 CloudFormation 스택으로 생성합니다. <code>eksctl-(클러스터 이름)-nodegroup-ng-(임의의 숫자/알파벳)</code>이라는 이름을 보실 수 있을 것입니다. 이 스택은 다음과 같은 리소스로 구성되어 있습니다. (가린 부분은 클러스터 이름 및 노드 그룹의 임의의 숫자/알파벳 입니다)</p>
 <p>아래 설명은 Logical ID 기준입니다.</p>
 <figure><img src="/img/eks-resources-with-eksctl-2.png"
-    alt="EKS 클러스터 노드 그룹의 CloudFormation 스택"><figcaption>
-      <p>EKS 클러스터 노드 그룹의 CloudFormation 스택</p>
-    </figcaption>
+			alt="EKS 클러스터 노드 그룹의 CloudFormation 스택"><figcaption>
+			<p>EKS 클러스터 노드 그룹의 CloudFormation 스택</p>
+		</figcaption>
 </figure>
 
 <ul>
@@ -265,9 +265,9 @@
 <p>관리자는 Fargate Profile을 사용해서 어떤 파드를 Fargate에서 실행할 지 선언할 수 있습니다. Profile의 selector에 네임스페이스를 정의하고, 키-값으로 레이블 필드를 정의하면 됩니다. 레이블을 정의하지 않으면 선택한 네임스페이스의 모든 파드를 Fargate로 실행합니다. 자세한 내용은 <a href="https://docs.aws.amazon.com/ko_kr/eks/latest/userguide/fargate-profile.html">AWS의 문서</a>를 참고해 주세요.</p>
 <p>그러면 어떤 리소스들이 생성되었는지 한 번 살펴볼까요? (검정색으로 가린 부분은 클러스터 이름입니다)</p>
 <figure><img src="/img/eks-resources-with-eksctl-3.png"
-    alt="Fargate를 사용하는 EKS 클러스터 CloudFormation 스택"><figcaption>
-      <p>Fargate를 사용하는 EKS 클러스터 CloudFormation 스택</p>
-    </figcaption>
+			alt="Fargate를 사용하는 EKS 클러스터 CloudFormation 스택"><figcaption>
+			<p>Fargate를 사용하는 EKS 클러스터 CloudFormation 스택</p>
+		</figcaption>
 </figure>
 
 <p>다른 리소스는 모두 동일한데, <strong>FargatePodExecutionRole</strong>이라는 IAM Role을 볼 수 있습니다. 이 역할에는 <strong>AmazonEKSFargatePodExecutionRolePolicy</strong> 라는 AWS에서 관리하는 정책이 적용되어 있고, 이는 Fargate에서 EKS 파드를 실행할 때 필요한 서비스에 대한 권한을 받습니다. 실제로 살펴보면 ECR에 대한 권한이 부여되어 있습니다.</p>
@@ -361,8 +361,9 @@
         (d.head || d.body).appendChild(s);
     })();
 </script>
-<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
-<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+		<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+	
 </section>
 
 			</div>

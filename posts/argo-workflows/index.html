@@ -186,22 +186,22 @@
 </span></span><span style="display:flex;"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">A</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">template</span>: <span style="color:#ae81ff">echo</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">arguments</span>:
-</span></span><span style="display:flex;"><span>          <span style="color:#f92672">parameters</span>: [{<span style="color:#f92672">name: message, value</span>: <span style="color:#ae81ff">A}]</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">parameters</span>: [{<span style="color:#f92672">name</span>: <span style="color:#f92672">message, value</span>: <span style="color:#ae81ff">A}]</span>
 </span></span><span style="display:flex;"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">B</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">dependencies</span>: [<span style="color:#ae81ff">A]       </span> <span style="color:#75715e"># B는 A에 의존성이 있습니다.</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">template</span>: <span style="color:#ae81ff">echo</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">arguments</span>:
-</span></span><span style="display:flex;"><span>          <span style="color:#f92672">parameters</span>: [{<span style="color:#f92672">name: message, value</span>: <span style="color:#ae81ff">B}]</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">parameters</span>: [{<span style="color:#f92672">name</span>: <span style="color:#f92672">message, value</span>: <span style="color:#ae81ff">B}]</span>
 </span></span><span style="display:flex;"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">C</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">dependencies</span>: [<span style="color:#ae81ff">A]       </span> <span style="color:#75715e"># C도 A에 의존성이 있습니다.</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">template</span>: <span style="color:#ae81ff">echo</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">arguments</span>:
-</span></span><span style="display:flex;"><span>          <span style="color:#f92672">parameters</span>: [{<span style="color:#f92672">name: message, value</span>: <span style="color:#ae81ff">C}]</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">parameters</span>: [{<span style="color:#f92672">name</span>: <span style="color:#f92672">message, value</span>: <span style="color:#ae81ff">C}]</span>
 </span></span><span style="display:flex;"><span>      - <span style="color:#f92672">name</span>: <span style="color:#ae81ff">D</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">dependencies</span>: [<span style="color:#ae81ff">B, C]    </span> <span style="color:#75715e"># D는 B, C에 의존성이 있습니다. </span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">template</span>: <span style="color:#ae81ff">echo</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f92672">arguments</span>:
-</span></span><span style="display:flex;"><span>          <span style="color:#f92672">parameters</span>: [{<span style="color:#f92672">name: message, value</span>: <span style="color:#ae81ff">D}]</span>
+</span></span><span style="display:flex;"><span>          <span style="color:#f92672">parameters</span>: [{<span style="color:#f92672">name</span>: <span style="color:#f92672">message, value</span>: <span style="color:#ae81ff">D}]</span>
 </span></span></code></pre></div><p>실제로 수행해 보면 다음과 같습니다.</p>
 <figure><img src="/img/argo-workflows-4.png">
 </figure>
@@ -333,8 +333,9 @@ time=&#34;2024-07-06T13:32:58 UTC&#34; level=info msg=&#34;sub-process exited&#3
         (d.head || d.body).appendChild(s);
     })();
 </script>
-<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
-<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+		<noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+		<a href="https://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
+	
 </section>
 
 			</div>

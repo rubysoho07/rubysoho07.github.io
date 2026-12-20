@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
-	<meta name="generator" content="Hugo 0.161.1">
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>GoniGoni!</title>
@@ -33,6 +32,7 @@
           gtag('config', 'G-JN7PQ7YC6Q');
         }
       </script>
+	<meta name="generator" content="Hugo 0.172.4">
 </head>
 <body class="body">
 	<div class="container container--outer">
@@ -143,16 +143,16 @@
 	<div class="content list__excerpt post__content clearfix">
 		<p>RDS MySQL을 이용하면, 아래와 같이 CloudWatch에 일반/감사/느린 쿼리 로그를 찍도록 설정할 수 있다.</p>
 <figure><img src="/img/rds-logging-1.png"
-    alt="로그 찍기 설정(RDS 인스턴스 생성 시)"><figcaption>
-      <p>로그 찍기 설정(RDS 인스턴스 생성 시)</p>
-    </figcaption>
+			alt="로그 찍기 설정(RDS 인스턴스 생성 시)"><figcaption>
+			<p>로그 찍기 설정(RDS 인스턴스 생성 시)</p>
+		</figcaption>
 </figure>
 
 <p>그리고 RDS 콘솔에 들어가면 로그 파일을 볼 수 있는데, 일반 로그나 느린 쿼리 로그를 찾을 수 없었다. 그래서 CloudWatch Logs를 찾아봤지만, 역시 로그가 없었다.</p>
 <figure><img src="/img/rds-logging-2.png"
-    alt="로그 파일이 없다(-_-&hellip;)"><figcaption>
-      <p>로그 파일이 없다(-_-&hellip;)</p>
-    </figcaption>
+			alt="로그 파일이 없다(-_-&hellip;)"><figcaption>
+			<p>로그 파일이 없다(-_-&hellip;)</p>
+		</figcaption>
 </figure>
 
 <p>그 이유를 찾아 보니, 파라미터 그룹에 로그 관련 설정을 하지 않은 것이 원인이었다.</p>
@@ -234,18 +234,18 @@ REPORT RequestId: 2dce0b80-5fb4-11e8-b5b7-41e11422a67a  Duration: 1.56 ms       
 		<p>최근에 Timestamp가 있는 데이터를 다루다가, 신기한 버그를 발견하여 여기에 기록해 본다. 해당 문제가 수정된 것 같기는 한데, 아직 배포는 안 된 것 같다.</p>
 <h3 id="windows에서-발생하는-버그">Windows에서 발생하는 버그</h3>
 <figure><img src="/img/python_fromtimestamp_windows.png"
-    alt="fromtimestamp 함수의 버그 (Windows)"><figcaption>
-      <p>fromtimestamp 함수의 버그 (Windows)</p>
-    </figcaption>
+			alt="fromtimestamp 함수의 버그 (Windows)"><figcaption>
+			<p>fromtimestamp 함수의 버그 (Windows)</p>
+		</figcaption>
 </figure>
 
 <p><a href="https://bugs.python.org/issue29097">해당 이슈</a>에 대해 설명한 부분을 확인하면, <strong><em>0에서 86399</em></strong> 사이의 값을 입력하면 OSError가 발생한다.</p>
 <h3 id="ubuntu에서는">Ubuntu에서는?</h3>
 <p>잘 동작한다. 심지어 Windows 10에 깔린 Ubuntu를 이용했고, 3.5.x 버전인데도 멀쩡히 잘 돌아간다.</p>
 <figure><img src="/img/python_fromtimestamp_ubuntu.png"
-    alt="Ubuntu에서는 정상적으로 동작한다."><figcaption>
-      <p>Ubuntu에서는 정상적으로 동작한다.</p>
-    </figcaption>
+			alt="Ubuntu에서는 정상적으로 동작한다."><figcaption>
+			<p>Ubuntu에서는 정상적으로 동작한다.</p>
+		</figcaption>
 </figure>
 
 <h3 id="참고자료">참고자료</h3>
